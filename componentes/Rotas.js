@@ -12,7 +12,7 @@ export default function Rotas() {
     return (
         <NavigationContainer>
             <Stack.Navigator>
-                <Stack.Screen name="Spalsh" component={SplashScreen} options={{ headerShowm: false}}/>
+                <Stack.Screen name="Splash" component={SplashScreen} options={{ headerShowm: false}}/>
                 <Stack.Screen name="Home" component={Home}/>
                 <Stack.Screen name="Cadastro" component={Cadastro}/>
                 <Stack.Screen name="Alterar" component={Alterar}/>
